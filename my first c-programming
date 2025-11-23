@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    int sum = a + b;
+    int diff = a - b;
+
+    printf("\n--- Results ---\n");
+    printf("First Number: %d\n", a);
+    printf("Second Number: %d\n", b);
+    printf("Addition = %d\n", sum);
+    printf("Subtraction = %d\n", diff);
+
+    
+    printf("Addition and Subtraction together: %d , %d\n", sum, diff);
+
+    return 0;
+}
